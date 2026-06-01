@@ -3,11 +3,11 @@
 
 int main()
 {
-    float number1,number2;
+    float number3,number2;
     char operator1;
 
      printf("Enter the first number: ");
-     scanf("%f",&number1);
+     scanf("%f",&number3);
 
      printf("Enter the second number: ");
      scanf("%f",&number2);
@@ -17,19 +17,19 @@ int main()
 
      if (operator1 == '+')
      {
-         printf("Answer = %.2f",number1+number2);
+         printf("Answer = %.2f",number3+number2);
      }
      else if (operator1 == '-')
      {
-         printf("Answer = %.2f",number1-number2);
+         printf("Answer = %.2f",number3-number2);
      }
      else if (operator1 == '*')
      {
-         printf("Answer = %.2f",number1*number2);
+         printf("Answer = %.2f",number3*number2);
      }
      else if (operator1 == '/')
      {
-         printf("Answer = %.2f",number1/number2);
+         printf("Answer = %.2f",number3/number2);
      }
 
 
